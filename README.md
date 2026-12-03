@@ -5,36 +5,32 @@ A MySQL project that models a small e-commerce business and answers real busines
 📌 Project Overview
 Item	        Details
 Database	    MySQL (sql_project)
-Tool	        MySQL Workbench
-Tables	      customers, orders
-Total queries	25 (Beginner → Advanced)
-Currency	    Indian Rupees (₹)
+,Tool	        MySQL Workbench
+,Tables	      customers, orders
+,Total queries	25 (Beginner → Advanced)
+,Currency	    Indian Rupees (₹)
 
 Goals
 Understand customer distribution and sign-up trends
-Measure revenue by customer and by product category
-Identify top customers and best-selling categories
-Segment customers and orders using business rules
-Practice core and advanced SQL concepts
+,Measure revenue by customer and by product category
+,Identify top customers and best-selling categories
+,Segment customers and orders using business rules
+,Practice core and advanced SQL concepts
 
 🔴 Advanced — Stored Procedures, CASE, Window Functions (Q21–Q25)
 #	Question	Concepts
 21	Classify each order as High / Medium / Low value	Stored procedure, CASE
-22	Rank customers by total spending	RANK() OVER
-23	Rank products within each category	RANK() OVER (PARTITION BY ...), subquery
-24	Classify orders by status and rank by value	Stored procedure, CASE, RANK()
-25	Rank customers and segment them (Premium / Regular / Basic)	CASE, RANK()
+,22	Rank customers by total spending	RANK() OVER
+,23	Rank products within each category	RANK() OVER (PARTITION BY ...), subquery
+,24	Classify orders by status and rank by value	Stored procedure, CASE, RANK()
+,25	Rank customers and segment them (Premium / Regular / Basic)	CASE, RANK()
 
 Business rules used
 
 Segment	Rule
-Order: High Value	order value ≥ ₹50,000
-Order: Medium Value	order value ≥ ₹20,000
-Order: Low Value	below ₹20,000
-Customer: Premium	total spent ≥ ₹60,000
-Customer: Regular	total spent ≥ ₹20,000
-Customer: Basic	below ₹20,000
-Order status: Delivered → Completed, Pending → Waiting	Other statuses → Other
+Order: High Value	order value ≥ ₹50,000,Order: Medium Value	order value ≥ ₹20,000,Order: Low Value	below ₹20,000,Customer: Premium	total spent ≥ ₹60,000,Customer: Regular	total spent ≥ ₹20,000,Customer: Basic	below ₹20,000,Order status: Delivered → Completed, Pending → Waiting	Other statuses → Other
+
+
 📊 Sample Insights (from the current dataset)
 
 Based on delivered orders:
